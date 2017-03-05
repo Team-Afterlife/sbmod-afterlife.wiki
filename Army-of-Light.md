@@ -10,7 +10,10 @@ Since it's an army working for a peaceful organisation, they do not aim to kill.
 
 Thanks to the research of all the patrons together, they're able to use technology that can restrain any criminal with only the power of light, hence their name.
 
-This technology, the weapons of light, is designed in such way that it does not instantly kill the enemy. It only restrains the enemy. But when used on full capacity, they're as deadly as a sharp blade.
-
 # Structure of the army
 The army has its own structure, independent of the union's structure. The only ones to command the army are the Patrons, or the Guardians, but the army cannot give orders to anybody of the Union.
+
+# Weapons of light
+As mentioned above, the Patrons created special weapons based on light energy. In normal conditions they aren't deadly, but when used on full capacity, these weapons are as deadly as any other weapon. Some even found ways to overclock them, but the Union declared those illegal.
+
+The weapons have two main parts: the hull and the core. The type of the core determines how strong the weapon is. But if you use a too strong hull for a weak core, nothing will happen. If you use a too strong core for a weaker hull however, the weapon will get really unstable and might explode. Overclocking is based on preventing these explosions, which then results in weapons with devastating power.
