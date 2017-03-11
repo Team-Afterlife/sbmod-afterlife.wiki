@@ -12,3 +12,6 @@ There are several ranks within the Union:
 - Peacekeeper, the middle rank. To earn the title of Peacekeeper, either you served for a long time as a Protector, or you solved or prevented multiple medium peace threatening problems as one. Peacekeepers are responsible for one star, and report directly to Guardians.
 - Protector, the second lowest rank. Protectors are Defenders that have solved or prevented multiple lower peace threatening problems, or have served for a long time. Protectors are responsible for a planet, and report to Peacekeepers.
 - Defender, the lowest possible rank. When recruits graduate, they get the title of Defender. They are send to a planet where they follow orders of a Protector.
+
+Before people are able to join the Union, they have to follow a training. During this training, they get the title of recruit. The training exists of several courses, where they learn how to prevent conflict but also how to defend themselves for when conflict can't be avoided and for when there's nobody of the army of light around to help them.
+Only recently they have also learned how to fight the taint.
