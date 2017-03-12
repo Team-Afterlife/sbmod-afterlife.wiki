@@ -1,0 +1,19 @@
+Before they were chosen to lead the Union, the Patrons were nothing more than a normal part of society. But, they all helped people one way or another. 
+
+One of them for example, was a doctor who did a lot of field work and sacrificed a part of her life to help tho who desperately needed help.
+Another is an experienced engineer, who's inventions have contributed to creating society as it is today.
+Each and every single one of them has committed their life to make the life of other's easier.
+
+On this page you'll be able to read how and why the Patrons were chosen.
+
+# The Glitch
+The chosen robots of the Glitch were surprisingly not the richest, nor those most skilled in battle. No, the commoners chose the two who helped their nation the most:
++ The female _wizard Cassandra_, known for her supernatural healing abilities and her enormous intellect.
++ The _blacksmith Wayland_, the first of a unique type of Glitch, known for his perfect smithing and for his masterpieces made of a previously unusable metal, rhodium.
+
+## Wayland the blacksmith
+Wayland was the very first of a succesful attempt to create a new, supercharged Glitch robot type: the B1t-128. Not only is this type stronger, they also have a faster working brain which makes them more effective in pretty much everything, but also causes them to be able to feel more emotions than the normal Glitch. This results in them being kind to every stranger they meet. But don't anger them or hurt their friends, because their strength is unique and because of their excellent heat resistance and strong body, they're pretty hard to kill.
+
+But thanks to that extreme strength and heat resistance, the B1t-128 is the only known intellectual being able to forge rhodium, a metal which has been known for ages but was impossible to forge because of it's high heat capacity and the too big amount of force needed.
+
+Wayland was "born" with an unexplainable passion for forging, and he soon surpassed his tutors.
