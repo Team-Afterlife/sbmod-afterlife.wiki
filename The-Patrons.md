@@ -16,4 +16,7 @@ Wayland was the very first of a succesful attempt to create a new, supercharged 
 
 But thanks to that extreme strength and heat resistance, the B1t-128 is the only known intellectual being able to forge rhodium, a metal which has been known for ages but was impossible to forge because of it's high heat capacity and the too big amount of force needed.
 
-Wayland was "born" with an unexplainable passion for forging, and he soon surpassed his tutors.
+Wayland was "born" with an unexplainable passion for forging, and he soon surpassed his tutors, perfecting his technique more and more every day. As his first work as freelancer, he accepted a challenge of a rivalling blacksmith, who saw a big threat in Wayland. Because this rival was much older than Wayland, he could choose what this challenge was. It sounded pretty simpel, create a sword out of rhodium. If he succeeded, then the blacksmith would give him his smithy. If not, then Wayland had to work for him. He accepted the challenge, and everybody thought he was doomed. 
+But Wayland succeeded, and his first masterpiece was created: the Orion Alpha. It was the best sword in existence. Stronger, harder and lighter than any other sword.
+
+As promised, the blacksmith gave him his smithy. But Wayland showed compassion, in a way only B1t-128 Glitches can, and bought his own, saving the blacksmith's job and life. In the years that followed, Wayland was the only B1t-128 with such a passion for forging and he created methods to use rhodium in transport (trains, ships, etc.) and buildings, improving the whole infrastructure of every nation.
