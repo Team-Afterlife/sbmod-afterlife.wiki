@@ -4,6 +4,7 @@ One of them for example, was a doctor who did a lot of field work and sacrificed
 Another is an experienced engineer, who's inventions have contributed to creating society as it is today.
 Each and every single one of them has committed their life to make the life of other's easier.
 
+Patrons are the most important people of the Union, and most of the time they can be found at the headquarters or out in the field.
 On this page you'll be able to read how and why the Patrons were chosen.
 
 # The Glitch
