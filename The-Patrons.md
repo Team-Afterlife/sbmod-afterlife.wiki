@@ -24,4 +24,4 @@ As promised, the blacksmith gave him his smithy. But Wayland showed compassion, 
 ## Cassandra the wizard
 Cassandra was born in a nobel family, living in a big house. While growing up, she had everything she could dream off. He parents paid for a tutor to educate her, but she had no interest at all. Why would she want to be educated if she could just get whatever she wanted by asking her servants? That question caused an ever lasting discussion between her and her parents.
 
-
+But someday an assassin broke into their house, with only mission: to kill the baron. Although the assassin failed to do so stealthily, he did manage to wound the baron deadly before getting killed himself. As Cassandra held her dying father in her hands, she called her servants to save him. (to be continued)
