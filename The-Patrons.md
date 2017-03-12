@@ -20,3 +20,8 @@ Wayland was "born" with an unexplainable passion for forging, and he soon surpas
 But Wayland succeeded, and his first masterpiece was created: the Orion Alpha. It was the best sword in existence. Stronger, harder and lighter than any other sword.
 
 As promised, the blacksmith gave him his smithy. But Wayland showed compassion, in a way only B1t-128 Glitches can, and bought his own, saving the blacksmith's job and life. In the years that followed, Wayland was the only B1t-128 with such a passion for forging and he created methods to use rhodium in transport (trains, ships, etc.) and buildings, improving the whole infrastructure of every nation.
+
+## Cassandra the wizard
+Cassandra was born in a nobel family, living in a big house. While growing up, she had everything she could dream off. He parents paid for a tutor to educate her, but she had no interest at all. Why would she want to be educated if she could just get whatever she wanted by asking her servants? That question caused an ever lasting discussion between her and her parents.
+
+
