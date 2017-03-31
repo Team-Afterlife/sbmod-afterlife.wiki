@@ -29,4 +29,6 @@ But someday an assassin broke into their house, with only mission: to kill the b
 
 Instead of vowing revenge, she comitted herself to the long and difficult studies to become one of the greatest healers in existence. Not only did she manage to improve the survival rate of heavily wounded people, she also found a way to lengthen the lives of the patrons, more by luck than by actual skill. The ritual was so long and complex, that even she was not able to remember it entirely. She had written everything down, but all this knowledge was lost when her old laboratory burned down, along with the old Union archives.
 
+# The Hylotl
+As to be expected, the Hylotl patrons were part of the higher society. But they weren't always like this. They were born as the son and daughter of a farmer, and got split up right after birth. (to be continued)
 
