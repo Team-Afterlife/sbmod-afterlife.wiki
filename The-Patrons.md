@@ -32,5 +32,7 @@ Instead of vowing revenge, she comitted herself to the long and difficult studie
 # The Hylotl
 As to be expected, the Hylotl patrons were part of the higher society. But they weren't always like this. They were born as the son and daughter of a farmer. On the day of their birth, the farm got raided by a group of ninjas, as an example for what would happen if anybody harrased them. A traveling samurai, named Masamoto, saw the burning house in the distance and quickly found his way to it. The moment he arrived, the ninjas were just about to take the newborn babies. Not giving him any chance to even draw his weapon, he quickly struck down the ninja closest to the babies so he could position himself between the babies and the remaining two ninjas. The first ninja tried to attack him with his tanto, but Masamoto was too fast for him and impaled him on his katana. The other ninja appeared to be the smartest of his friends, since he turned around and ran as fast as he could, disappearing into the dark night. 
 
+Masamoto decided to adopt the children as his own, since they had nobody left to care for them. They were twins, one grew up as a fierce girl, yet soft hearted. He decided to name her Akiko. The other one grew up as a rather silent boy, but with a heart of gold and one of the most complex minds of his time. Masamoto named him Yamada.
+
 (to be continued)
 
