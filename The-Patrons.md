@@ -37,5 +37,10 @@ Masamoto decided to adopt the children as his own, since they had nobody left to
 ## Akiko the samurai
 Akiko had always been attracted towards the art of being a samurai. Not just the several fighting skills they had to develop, like taijutsu, the art of unarmed fighting, but also the way they had to behave, their rules and manners. But above all, she knew that every samurai had a choice, the choice of how to live their life. And she knew that if one day she had that choice, she'd be the kindest as possible.
 
+When she grew older, Masamoto accepted both her and her brother at his school for samurai. She quickly felt at home and trained so hard that she quickly surpassed all the other students. When she graduated, she traveled around batteling any samurai on her path, as usual for a new samurai. But instead of killing her opponents, she always disarmed them or hurt them in such way that they could recover. 
+
+Due to the fact that she had never been defeated, she was able to start her own school. She teached her students her ways, how to be fierce yet merciful and helpful, but that you shouldn't hesitate to kill when your or somebody's life is threatened. The school participated in many contests and even surpassed her father's school, and it didn't take that long for the school to be one of the most known school's among the hylotl.
+
+
 (to be continued)
 
