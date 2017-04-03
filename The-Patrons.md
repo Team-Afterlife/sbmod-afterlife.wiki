@@ -34,5 +34,8 @@ As to be expected, the Hylotl patrons were part of the higher society. But they 
 
 Masamoto decided to adopt the children as his own, since they had nobody left to care for them. They were twins, one grew up as a fierce girl, yet soft hearted. He decided to name her Akiko. The other one grew up as a rather silent boy, but with a heart of gold and one of the most complex minds of his time. Masamoto named him Yamada.
 
+## Akiko the samurai
+Akiko had always been attracted towards the art of being a samurai. Not just the several fighting skills they had to develop, like taijutsu, the art of unarmed fighting, but also the way they had to behave, their rules and manners. But above all, she knew that every samurai had a choice, the choice of how to live their life. And she knew that if one day she had that choice, she'd be the kindest as possible.
+
 (to be continued)
 
