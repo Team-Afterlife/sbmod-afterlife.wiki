@@ -1,6 +1,6 @@
 When the treat of the ruin faded, people finaly believed they could live in peace, and from the ashes of the destroyed worlds a new alliance arose: the Union of Hope, commonly known as the UH or the Union.
 
-  ![Union Emblem](http://i.imgur.com/oB8Hsfx.png)
+ ![Union Emblem](http://i.imgur.com/veeVFG4.png)
 
 One man and one woman of every known race were chosen as Patrons, the heads of the Union who worked together to build a world living in peace.
 
